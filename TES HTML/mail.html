@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="dark">
+<title>Get Low Level | TES</title>
+<style type="text/css">
+
+
+
+
+@media only screen and (max-width: 720px) {
+    .container { width: 100% !important; max-width: 100% !important; }
+    .pad { padding-left: 18px !important; padding-right: 18px !important; }
+    .stack { display: block !important; width: 100% !important; }
+    .stack-gap { padding: 0 0 26px 0 !important; }
+    .col-r { padding-left: 0 !important; }
+    .stack-left { text-align: left !important; }
+    .hide-m { display: none !important; }
+    .dtv { display: block !important; width: 100% !important; padding: 0 0 24px 0 !important; }
+    .title-img { width: 100% !important; max-width: 100% !important; height: auto !important; }
+    .sub { font-size: 15px !important; letter-spacing: 1px !important; line-height: 26px !important; }
+    .mask { background-color: rgba(7, 11, 9, 0.62) !important; }
+    .speaker { display: block !important; width: 100% !important; padding: 0 0 18px 0 !important; }
+    .cta { padding: 36px 18px 44px 18px !important; }
+    .lbl { font-size: 11px !important; line-height: 16px !important; letter-spacing: 1.5px !important; }
+    .sec-h { font-size: 17px !important; line-height: 24px !important; }
+    .card-txt { font-size: 14px !important; line-height: 20px !important; }
+    .card-name { font-size: 16px !important; line-height: 22px !important; }
+    .body-m { font-size: 16px !important; line-height: 26px !important; }
+    .item-txt { font-size: 16px !important; line-height: 26px !important; }
+    .foot { font-size: 13px !important; line-height: 26px !important; letter-spacing: 1px !important; }
+    .fine { font-size: 12px !important; line-height: 20px !important; }
+    .ctr-m { text-align: center !important; }
+    .logo-r { margin-left: auto !important; margin-right: auto !important; }
+  }
+  @media only screen and (max-width: 300px) {
+    .sub { font-size: 13px !important; letter-spacing: 0.5px !important; }
+    .item-txt { font-size: 15px !important; }
+  }
+  @media only screen and (min-width: 721px) {
+    .container { width: 900px !important; }
+  }
+</style>
+</head>
+<body style="margin:0; padding:0; background-color:#030504;">
+
+
+<div style="display:none; font-size:1px; line-height:1px; max-height:0; max-width:0; opacity:0; overflow:hidden;">
+  Sunday, 3:00 PM IST. Go beyond the surface. Learn how things truly work under the hood.
+</div>
+
+
+<table width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#030504" style="background-color:#030504;">
+<tr>
+<td align="center" style="padding:24px 10px;">
+
+
+<table class="container" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#070b09" style="width:100%; max-width:900px; background-color:#070b09; border:1px solid #1f2c25;">
+
+
+
+
+    <tr>
+    <td class="pad" style="padding:28px 40px 20px 40px;">
+      <table width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td class="stack stack-gap" valign="middle" width="55%">
+            <table cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td valign="middle" style="padding-right:14px;">
+                  <img src="https://res.cloudinary.com/feswqlcc/image/upload/v1792783111/tes.logo.png" width="120" alt="TES" border="0" style="display:block; width:120px; height:auto;">
+                  <div style="font-family:'Courier New', Courier, monospace; font-size:12px; line-height:16px; font-weight:bold; color:#3df28a;">&lt;/&gt;</div>
+                </td>
+                <td valign="middle" style="padding-left:14px; border-left:1px solid #1f2c25; font-family:'Courier New', Courier, monospace; font-size:18px; line-height:17px; letter-spacing:2px; color:#cfd9d3;">
+                  THE ENIGMA<br>SOCIETY
+                  <div style="margin-top:8px; font-size:14px; letter-spacing:3px; color:#8fa298;">PRESENTS</div>
+                </td>
+              </tr>
+            </table>
+          </td>
+          <td class="stack stack-left" valign="middle" align="right" style="font-family:'Courier New', Courier, monospace; font-size:10px; line-height:17px; letter-spacing:2px; color:#cfd9d3;">
+            REAL SYSTEMS.<br>REAL CONCEPTS.<br>REAL IMPACT.
+            <div style="margin-top:8px; width:22px; height:2px; line-height:2px; font-size:2px; background-color:#3df28a;">&nbsp;</div>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+
+  <!-- Event -->
+  <tr>
+    <td class="pad" style="padding:4px 40px 0 40px;">
+      <img class="title-img" src="https://res.cloudinary.com/feswqlcc/image/upload/v1792780653/EventLogo.png" width="568" alt="Get Low Level" border="0" style="display:block; width:100%; max-width:568px; height:auto;">
+    </td>
+  </tr>
+
+
+
+
+  <tr>
+    <td background="https://res.cloudinary.com/feswqlcc/image/upload/v1792780595/71355eae-ba6a-4f82-a4fd-685a0f649711.jpg" bgcolor="#070b09" valign="top" style="background-color:#070b09; background-image:url('https://res.cloudinary.com/feswqlcc/image/upload/v1792780595/71355eae-ba6a-4f82-a4fd-685a0f649711.jpg'); background-position:center top; background-repeat:no-repeat; background-size:100% auto;">
+
+
+      <table class="mask" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#070b09" style="background-color:rgba(7,11,9,0.66);">
+
+
+
+
+
+
+        <tr>
+
+
+ <td class="pad" style="padding:8px 40px 0 40px;">
+            <table width="100%" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td valign="middle" width="38" style="font-family:'Courier New', Courier, monospace; font-size:18px; line-height:20px; font-weight:bold; color:#3df28a;">&gt;_</td>
+                <td valign="middle">
+                  <!-- thin rule: a 2px-tall nested table so the row height does not stretch it -->
+                  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                    <tr>
+                      <td height="2" bgcolor="#3df28a" style="height:2px; background-color:#3df28a; font-size:1px; line-height:1px;">&nbsp;</td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+
+
+
+
+
+
+
+        <tr>
+          <td class="pad" style="padding:24px 40px 0 40px;">
+            <table width="100%" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td class="stack stack-gap" valign="top" width="50%" style="padding-right:20px; font-family:'Courier New', Courier, monospace; font-size:16px; line-height:28px; letter-spacing:2px; color:#e8f0ec;">
+                  <span class="sub">A SESSION ON <span style="color:#3df28a;">SYSTEMS PROGRAMMING</span><br>AND <span style="color:#3df28a;">LOW LEVEL DEVELOPMENT</span></span>
+                </td>
+                <td class="stack" valign="top" width="50%" style="padding-left:20px;">
+                  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                    <tr>
+                      <td bgcolor="#0b110e" style="background-color:#0b110e; border:1px solid #5b6fb0; border-radius:6px; padding:0;">
+                        <div style="padding:8px 12px; border-bottom:1px solid #2c3a55; font-family:'Courier New', Courier, monospace; font-size:11px; line-height:14px; color:#3b4a66;">
+                          &#9679;&nbsp;&#9679;&nbsp;&#9679;
+                        </div>
+                        <div style="padding:14px 16px; font-family:'Courier New', Courier, monospace; font-size:12px; line-height:20px; color:#cfd9d3;">
+                          <span style="color:#3df28a;">user@system</span>:~$ ls<br>
+                          &gt; memory/<br>
+                          &gt; processes/<br>
+                          &gt; system-calls/<br>
+                          &gt; compilers/<br>
+                          &gt; build/<br>
+                          &gt; debuggers/<br>
+                          &gt; computer graphics/<br>
+                          &gt; operationg systems/<br>
+                          &gt; computer architecture/<br>
+
+
+&gt; networking-sockets/<br>
+                          &gt; computer organization/<br>
+                          &gt; concurrency-threads/<br>
+                          &gt; ...
+                        </div>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+
+
+
+
+
+        <tr>
+          <td class="pad" style="padding:36px 40px 0 40px;">
+            <table width="100%" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+
+
+                <td class="stack stack-gap" valign="top" width="50%" style="padding-right:20px;">
+                  <div class="body-m" style="font-family:'Courier New', Courier, monospace; font-size:15px; line-height:24px; color:#e8f0ec;">
+                  Explore what happens beneath the abstractions.<br> Learn how things truly work under the hood.
+                  </div>
+
+
+
+
+
+
+
+
+
+
+                  <div style="margin-top:32px;">
+                    <div class="sec-h" style="font-family:'Courier New', Courier, monospace; font-size:15px; line-height:22px; font-weight:bold; letter-spacing:2px; color:#3df28a;">
+                      WHAT TO EXPECT?
+                    </div>
+                    <table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:18px;">
+                      <tr>
+                        <td width="26" valign="top" style="font-family:'Courier New', Courier, monospace; font-size:16px; line-height:26px; color:#3df28a;">&gt;</td>
+                        <td class="item-txt" valign="top" style="font-family:'Courier New', Courier, monospace; font-size:16px; line-height:26px; color:#e8f0ec; padding-bottom:12px;">Core concepts in systems programming</td>
+                      </tr>
+                      <tr>
+                        <td width="26" valign="top" style="font-family:'Courier New', Courier, monospace; font-size:16px; line-height:26px; color:#3df28a;">&gt;</td>
+                        <td class="item-txt" valign="top" style="font-family:'Courier New', Courier, monospace; font-size:16px; line-height:26px; color:#e8f0ec; padding-bottom:12px;">Low level development insights</td>
+                      </tr>
+                      <tr>
+                        <td width="26" valign="top" style="font-family:'Courier New', Courier, monospace; font-size:16px; line-height:26px; color:#3df28a;">&gt;</td>
+                        <td class="item-txt" valign="top" style="font-family:'Courier New', Courier, monospace; font-size:16px; line-height:26px; color:#e8f0ec;">Practical examples &amp; real-world applications</td>
+                      </tr>
+                    </table>
+                  </div>
+                </td>
+
+
+
+
+
+
+
+
+                <td class="stack col-r" valign="top" width="50%" style="padding-left:20px;">
+                  <div class="sec-h" style="font-family:'Courier New', Courier, monospace; font-size:15px; line-height:22px; font-weight:bold; letter-spacing:2px; color:#3df28a;">
+                    WHO CAN ATTEND?
+                  </div>
+
+
+<table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:18px;">
+                    <tr>
+                      <td width="26" valign="top" style="font-family:'Courier New', Courier, monospace; font-size:16px; line-height:26px; color:#3df28a;">&gt;</td>
+                      <td class="item-txt" valign="top" style="font-family:'Courier New', Courier, monospace; font-size:18px; line-height:26px; color:#e8f0ec;"> Years>=2 (2nd / 3rd years +)</td>
+                    </tr>
+                  </table>
+                  <table cellpadding="0" cellspacing="0" border="0" style="margin-top:14px;">
+                    <tr>
+                      <td width="26">&nbsp;</td>
+                      <td class="item-txt" style="border-left:2px solid #3df28a; padding-left:14px; font-family:'Courier New', Courier, monospace; font-size:16px; line-height:21px; color:#cfd9e0;">
+                       <div class="sec-h" style="font-family:'Courier New', Courier, monospace; font-size:14px; line-height:22px; font-weight:bold; letter-spacing:2px; color:#3df28a;">
+                    Curious Freshmen?
+                  </div>
+                 This session is open to all.<br>
+You're welcome to join us!
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+
+
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+
+        <!-- Speakers -->
+        <tr>
+          <td class="pad" style="padding:44px 40px 0 40px;">
+            <div class="sec-h" style="font-family:'Courier New', Courier, monospace; font-size:20px; line-height:22px; font-weight:bold; letter-spacing:2px; color:#3df28a;">
+              OUR SPEAKERS
+            </div>
+            <div class="body-m" style="margin-top:6px; font-family:'Courier New', Courier, monospace; font-size:14px; line-height:18px; color:#9fb0a6;">
+              The session will be conducted by:
+            </div>
+
+
+            <table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:26px;">
+              <tr>
+
+
+                <!-- Ritu Sir -->
+                <td class="speaker" width="33%" valign="top" style="padding:0 8px;">
+                  <a href="https://www.linkedin.com/in/rituraj12797/" target="_blank" style="display:block; text-decoration:none; color:inherit;">
+                  <table width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#0b110e" style="background-color:#0b110e; border:1px solid #2c3a55; border-radius:8px;">
+                    <tr>
+                      <td align="center" style="padding:20px 12px 0 12px;">
+                        <img src="https://res.cloudinary.com/feswqlcc/image/upload/v1792786187/ritu_sir.jpg" width="84" height="84" alt="Ritu Raj" style="display:block; width:84px; height:84px; border:2px solid #3df28a; border-radius:42px; margin:0 auto;">
+                      </td>
+                    </tr>
+                    <tr>
+                      <td class="card-name" align="center" style="padding:14px 12px 0 12px; font-family:'Courier New', Courier, monospace; font-size:14px; line-height:18px; font-weight:bold; color:#e8f0ec;">Ritu Raj</td>
+                    </tr>
+                    <tr>
+                      <td class="lbl" align="center" style="padding:4px 12px 0 12px; font-family:'Courier New', Courier, monospace; font-size:10px; line-height:14px; letter-spacing:2px; color:#3df28a;">2022-IMG BATCH</td>
+                    </tr>
+                    <tr>
+                      <td style="padding:16px 16px 0 16px;">
+                        <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                          <tr><td height="1" bgcolor="#1f2c25" style="height:1px; background-color:#1f2c25; font-size:1px; line-height:1px;">&nbsp;</td></tr>
+                        </table>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td style="padding:14px 16px 0 16px;">
+                        <div class="lbl" style="font-family:'Courier New', Courier, monospace; font-size:10px; line-height:14px; letter-spacing:2px; color:#8fa298;">ACHIEVEMENT</div>
+                        <div class="card-txt" style="margin-top:6px; font-family:'Courier New', Courier, monospace; font-size:13px; line-height:18px; color:#e8f0ec;">PPO at DE Shaw</div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td style="padding:14px 16px 20px 16px;">
+                        <div class="lbl" style="font-family:'Courier New', Courier, monospace; font-size:10px; line-height:14px; letter-spacing:2px; color:#8fa298;">EXPERTISE</div>
+                        <table cellpadding="0" cellspacing="0" border="0" style="margin-top:6px;">
+                          <tr>
+                            <td width="16" valign="top" style="font-family:'Courier New', Courier, monospace; font-size:13px; line-height:18px; color:#3df28a;">&gt;</td>
+                            <td class="card-txt" valign="top" style="font-family:'Courier New', Courier, monospace; font-size:13px; line-height:18px; color:#e8f0ec; padding-bottom:4px;">Systems programming</td>
+                          </tr>
+                          <tr>
+                            <td width="16" valign="top" style="font-family:'Courier New', Courier, monospace; font-size:13px; line-height:18px; color:#3df28a;">&gt;</td>
+                            <td class="card-txt" valign="top" style="font-family:'Courier New', Courier, monospace; font-size:13px; line-height:18px; color:#e8f0ec;">Low-level development</td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+                  </table>
+                  </a>
+                </td>
+
+
+                <!-- Taksh Sir -->
+                <td class="speaker" width="33%" valign="top" style="padding:0 8px;">
+                  <a href="https://www.linkedin.com/in/taksh-patel-a78b531a8/" target="_blank" style="display:block; text-decoration:none; color:inherit;">
+                  <table width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#0b110e" style="background-color:#0b110e; border:1px solid #2c3a55; border-radius:8px;">
+                    <tr>
+                      <td align="center" style="padding:20px 12px 0 12px;">
+                        <img src="https://res.cloudinary.com/feswqlcc/image/upload/v1792786123/taksh_sir.jpg" width="84" height="84" alt="Taksh Patel Sir" style="display:block; width:84px; height:84px; border:2px solid #3df28a; border-radius:42px; margin:0 auto;">
+                      </td>
+                    </tr>
+                    <tr>
+                      <td class="card-name" align="center" style="padding:14px 12px 0 12px; font-family:'Courier New', Courier, monospace; font-size:14px; line-height:18px; font-weight:bold; color:#e8f0ec;">Taksh Patel</td>
+                    </tr>
+                    <tr>
+                      <td class="lbl" align="center" style="padding:4px 12px 0 12px; font-family:'Courier New', Courier, monospace; font-size:10px; line-height:14px; letter-spacing:2px; color:#3df28a;">2023-IMT BATCH</td>
+                    </tr>
+                    <tr>
+                      <td style="padding:16px 16px 0 16px;">
+                        <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                          <tr><td height="1" bgcolor="#1f2c25" style="height:1px; background-color:#1f2c25; font-size:1px; line-height:1px;">&nbsp;</td></tr>
+                        </table>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td style="padding:14px 16px 0 16px;">
+                        <div class="lbl" style="font-family:'Courier New', Courier, monospace; font-size:10px; line-height:14px; letter-spacing:2px; color:#8fa298;">ACHIEVEMENT</div>
+                        <div class="card-txt" style="margin-top:6px; font-family:'Courier New', Courier, monospace; font-size:13px; line-height:18px; color:#e8f0ec;">GSoC '25 at Rizin</div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td style="padding:14px 16px 20px 16px;">
+                        <div class="lbl" style="font-family:'Courier New', Courier, monospace; font-size:10px; line-height:14px; letter-spacing:2px; color:#8fa298;">EXPERTISE</div>
+                        <table cellpadding="0" cellspacing="0" border="0" style="margin-top:6px;">
+                          <tr>
+                            <td width="16" valign="top" style="font-family:'Courier New', Courier, monospace; font-size:13px; line-height:18px; color:#3df28a;">&gt;</td>
+                            <td class="card-txt" valign="top" style="font-family:'Courier New', Courier, monospace; font-size:13px; line-height:18px; color:#e8f0ec; padding-bottom:4px;">Debuggers</td>
+                          </tr>
+                          <tr>
+                            <td width="16" valign="top" style="font-family:'Courier New', Courier, monospace; font-size:13px; line-height:18px; color:#3df28a;">&gt;</td>
+                            <td class="card-txt" valign="top" style="font-family:'Courier New', Courier, monospace; font-size:13px; line-height:18px; color:#e8f0ec;">Compilers</td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+                  </table>
+                  </a>
+                </td>
+
+
+                <!-- Naren Sir -->
+                <td class="speaker" width="33%" valign="top" style="padding:0 8px;">
+                  <a href="https://www.linkedin.com/in/naren-sirigere/" target="_blank" style="display:block; text-decoration:none; color:inherit;">
+                  <table width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#0b110e" style="background-color:#0b110e; border:1px solid #2c3a55; border-radius:8px;">
+                    <tr>
+                      <td align="center" style="padding:20px 12px 0 12px;">
+                        <img src="https://res.cloudinary.com/feswqlcc/image/upload/v1792786288/naren_sir.jpg" width="84" height="84" alt="Naren" style="display:block; width:84px; height:84px; border:2px solid #3df28a; border-radius:42px; margin:0 auto;">
+                      </td>
+                    </tr>
+                    <tr>
+                      <td class="card-name" align="center" style="padding:14px 12px 0 12px; font-family:'Courier New', Courier, monospace; font-size:14px; line-height:18px; font-weight:bold; color:#e8f0ec;">Naren Sirigere </td>
+                    </tr>
+                    <tr>
+                      <td class="lbl" align="center" style="padding:4px 12px 0 12px; font-family:'Courier New', Courier, monospace; font-size:10px; line-height:14px; letter-spacing:2px; color:#3df28a;">2024-IMT BATCH</td>
+                    </tr>
+                    <tr>
+                      <td style="padding:16px 16px 0 16px;">
+                        <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                          <tr><td height="1" bgcolor="#1f2c25" style="height:1px; background-color:#1f2c25; font-size:1px; line-height:1px;">&nbsp;</td></tr>
+                        </table>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td style="padding:14px 16px 0 16px;">
+                        <div class="lbl" style="font-family:'Courier New', Courier, monospace; font-size:10px; line-height:14px; letter-spacing:2px; color:#8fa298;">ACHIEVEMENT</div>
+                        <div class="card-txt" style="margin-top:6px; font-family:'Courier New', Courier, monospace; font-size:13px; line-height:18px; color:#e8f0ec;">GSoC '26 at Rizin</div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td style="padding:14px 16px 20px 16px;">
+                        <div class="lbl" style="font-family:'Courier New', Courier, monospace; font-size:10px; line-height:14px; letter-spacing:2px; color:#8fa298;">EXPERTISE</div>
+                        <table cellpadding="0" cellspacing="0" border="0" style="margin-top:6px;">
+                          <tr>
+                            <td width="16" valign="top" style="font-family:'Courier New', Courier, monospace; font-size:13px; line-height:18px; color:#3df28a;">&gt;</td>
+                            <td class="card-txt" valign="top" style="font-family:'Courier New', Courier, monospace; font-size:13px; line-height:18px; color:#e8f0ec; padding-bottom:4px;">Proficient in compilers</td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+                  </table>
+                  </a>
+                </td>
+
+
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+
+
+    </td>
+  </tr>
+
+
+  <!-- Event -->
+  <tr>
+    <td class="pad" style="padding:40px 40px 0 40px;">
+      <table width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td height="1" bgcolor="#1f2c25" style="height:1px; background-color:#1f2c25; font-size:1px; line-height:1px;">&nbsp;</td>
+        </tr>
+      </table>
+      <table width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td class="dtv" width="33%" valign="top" style="padding:26px 14px 0 0;">
+            <div class="lbl" style="font-family:'Courier New', Courier, monospace; font-size:10px; line-height:14px; letter-spacing:2px; color:#8fa298;">DATE</div>
+            <div style="margin-top:6px; font-family:'Courier New', Courier, monospace; font-size:18px; line-height:24px; font-weight:bold; color:#e8f0ec;">SUNDAY</div>
+            <div class="fine" style="margin-top:2px; font-family:'Courier New', Courier, monospace; font-size:12px; line-height:18px; color:#9fb0a6;">25 Oct 2026</div>
+          </td>
+          <td class="hide-m" width="1" bgcolor="#1f2c25" style="width:1px; background-color:#1f2c25; font-size:1px; line-height:1px;">&nbsp;</td>
+          <td class="dtv" width="33%" valign="top" style="padding:26px 14px 0 18px;">
+            <div class="lbl" style="font-family:'Courier New', Courier, monospace; font-size:10px; line-height:14px; letter-spacing:2px; color:#8fa298;">TIME</div>
+            <div style="margin-top:6px; font-family:'Courier New', Courier, monospace; font-size:14px; line-height:24px; font-weight:bold; color:#e8f0ec;">3:00 &ndash; 5:30 PM</div>
+            <div class="fine" style="margin-top:2px; font-family:'Courier New', Courier, monospace; font-size:12px; line-height:18px; color:#9fb0a6;">IST</div>
+          </td>
+          <td class="hide-m" width="1" bgcolor="#1f2c25" style="width:1px; background-color:#1f2c25; font-size:1px; line-height:1px;">&nbsp;</td>
+          <td class="dtv" width="33%" valign="top" style="padding:26px 0 0 18px;">
+            <div class="lbl" style="font-family:'Courier New', Courier, monospace; font-size:10px; line-height:14px; letter-spacing:2px; color:#8fa298;">VENUE</div>
+            <div style="margin-top:6px; font-family:'Courier New', Courier, monospace; font-size:14px; line-height:24px; font-weight:bold; color:#e8f0ec;">LT-1</div>
+            <div class="fine" style="margin-top:2px; font-family:'Courier New', Courier, monospace; font-size:12px; line-height:18px; color:#9fb0a6;">B-205</div>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Laptop note -->
+  <tr>
+    <td class="pad" style="padding:40px 40px 0 40px;">
+      <table width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#0b110e" style="background-color:#0b110e; border:1px solid #2c3a55; border-radius:8px;">
+        <tr>
+          <td class="pad" style="padding:20px 24px;">
+            <div class="sec-h" style="font-family:'Courier New', Courier, monospace; font-size:15px; line-height:22px; font-weight:bold; letter-spacing:2px; color:#f11049;">&gt; BRING YOUR LAPTOP</div>
+            <div class="item-txt" style="margin-top:8px; font-family:'Courier New', Courier, monospace; font-size:16px; line-height:26px; color:#e8f0ec;">Don't forget to bring your laptops to the session, since it will be hands-on.</div>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr>
+    <td class="pad" style="padding:40px 40px 0 40px;">
+      <table width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td height="1" bgcolor="#1f2c25" style="height:1px; background-color:#1f2c25; font-size:1px; line-height:1px;">&nbsp;</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr>
+    <td class="pad" style="padding:26px 40px 0 40px;">
+      <table width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td class="stack stack-gap ctr-m" width="35%" valign="middle" align="left" style="font-family:'Courier New', Courier, monospace; font-size:16px; line-height:24px; color:#3df28a;">
+            &gt;_ <span style="font-family:Georgia, 'Times New Roman', serif; font-style:italic; font-size:19px; color:#e8f0ec;">Build deeper.</span><span style="color:#3df28a;">_</span>
+          </td>
+          <td class="stack stack-gap" width="30%" valign="middle" align="center">
+            <table cellpadding="0" cellspacing="0" border="0" align="center">
+              <tr>
+                <td style="border:1px solid #3df28a; padding:10px 16px;">
+                  <a href="https://res.cloudinary.com/feswqlcc/image/upload/v1792831303/TES.png" style="font-family:'Courier New', Courier, monospace; font-size:12px; line-height:16px; letter-spacing:2px; font-weight:bold; color:#3df28a; text-decoration:none;">&gt; VIEW EVENT</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+          <td class="stack" width="35%" valign="middle" align="right">
+            <img class="logo-r" src="https://res.cloudinary.com/feswqlcc/image/upload/v1792783507/tes.logo.png" width="120" alt="TES" border="0" style="display:block; width:120px; height:auto; margin-left:auto;">
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr>
+    <td class="pad" style="padding:22px 40px 0 40px; font-family:'Courier New', Courier, monospace; font-size:11px; line-height:22px; letter-spacing:1px; color:#cfd9d3;">
+      <a class="foot" href="https://www.instagram.com/tes_iiitm/" style="color:#3df28a; text-decoration:none;">INSTAGRAM</a>
+      <span style="color:#3b4a40;">&nbsp;/&nbsp;</span>
+      <a class="foot" href="https://www.linkedin.com/company/tes-the-enigma-society/posts/?feedView=all" style="color:#3df28a; text-decoration:none;">LINKEDIN</a>
+      <span style="color:#3b4a40;">&nbsp;/&nbsp;</span>
+      <a class="foot" href="https://medium.com/@tes.abviiitm" style="color:#3df28a; text-decoration:none;">MEDIUM</a>
+      <span style="color:#3b4a40;">&nbsp;/&nbsp;</span>
+      <a class="foot" href="https://the-enigma-society.vercel.app/" style="color:#3df28a; text-decoration:none;">WEBSITE</a>
+      <span style="color:#3b4a40;">&nbsp;/&nbsp;</span>
+      <a class="foot" href="https://github.com/TESIIITM" style="color:#3df28a; text-decoration:none;">GITHUB</a>
+      <span style="color:#3b4a40;">&nbsp;/&nbsp;</span>
+      <a class="foot" href="https://chat.whatsapp.com/Gbf9POItExODa3r5rjevyx" style="color:#3df28a; text-decoration:none;">TES WhatsApp Community</a>
+    </td>
+  </tr>
+  <tr>
+  </tr>
+
+
+</table>
+
+
+</td>
+</tr>
+</table>
+
+
+</body>
+</html>
